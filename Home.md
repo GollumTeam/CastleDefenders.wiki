@@ -18,7 +18,7 @@ Within the daily fight against the evil mobs of minecraft, who could do without 
 
 Mercenaries spawn from blocks found in the mod's buildings. They can be recruited with ****** and then will follow you until ******* or death. They have special abilities as explained [here](Mercenaries) and should help you during your journey!
 
-### NPCs: [defenders](Defenders)
+#### NPCs: [defenders](Defenders)
 
 Defenders spawn from certain [blocks](Blocks) you can craft using the recipes shown [here](Recipes). They will hold their position the best they can, and may prevent you from mob raids. You can see the different kinds of defenders [here](Defenders).
 
