@@ -2,7 +2,7 @@
 
 ## Defender spawners
 
-![cdcd](http://www.hostingpics.net/viewer.php?id=684774ArcherSpawner.png)
+![testReussi](http://img11.hostingpics.net/pics/684774ArcherSpawner.png)
 
-![gdfg](http://www.hostingpics.net/viewer.php?id=684774ArcherSpawner.png)
+![error](http://www.hostingpics.net/viewer.php?id=684774ArcherSpawner.png)
 
