@@ -14,9 +14,11 @@ Within the daily fight against the evil mobs of minecraft, who could do without 
 
 ## Content
 
-### NPCs: [mercenaries](Mercenaries)
+### NPCs:
 
-Mercenaries spawn from blocks found in the mod's buildings. They can be recruited with ****** and then will follow you until ******* or death. They have special abilities as explained [here](Mercenaries) and should help you during your journey!
+    [Mercenaries](Mercenaries)
+
+    Mercenaries spawn from blocks found in the mod's buildings. They can be recruited with ****** and then ****will follow you until ******* or death. They have special abilities as explained [here](Mercenaries) and ****should help you during your journey!
 
 #### NPCs: [defenders](Defenders)
 
