@@ -18,7 +18,7 @@ Within the daily fight against the evil mobs of minecraft, who could do without 
 
 ####[Mercenaries:](Mercenaries)
 
-1Mercenaries spawn from blocks found in the mod's buildings. They can be recruited with ****** and then will 1follow you until ******* or death. They have special abilities as explained [here](Mercenaries) and should 1help you during your journey!
+1 Mercenaries spawn from blocks found in the mod's buildings. They can be recruited with ****** and then will 1 follow you until ******* or death. They have special abilities as explained [here](Mercenaries) and should 1 help you during your journey!
 
 ####[Defenders:](Defenders)
 
