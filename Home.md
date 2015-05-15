@@ -33,4 +33,9 @@ Castle Defenders' NPCs spawn from different kind of [blocks](Blocks). Some can b
 
 ### Buildings
 
-There are two kinds of buildings in Castle Defenders: [mercenary-type buildings](Mercenaries' buildings), and [dungeons](Dungeons). In the first ones you will meet villagers and mercenaries for hire. The second ones promiss to bring you great adventures and rewards.
+There are two kinds of buildings in Castle Defenders: [mercenary-type buildings](Mercenary buildings), and [dungeons](Dungeons). In the first ones you will meet villagers and [mercenaries:](Mercenaries) for hire. The second ones promiss to bring you great adventures and rewards.
+
+
+### Recipes
+
+You can craft Castle Defenders' blocks using the recipes listed [here](Recipes).
