@@ -28,7 +28,7 @@ Ennemies spawn from special [blocks](Blocks) you can find while exploring the mo
 
 ### Blocks
 
-Castle Defenders' NPCs spawn from different kind of [blocks](Blocks). There are two sorts of blocks: the [craftable blocks](Craftable blocks) you can create to add [defenders](Defenders) to your home, and the [non-craftable blocks](Non-craftable blocks) that can only be found in the mod's buildings and generates [mercenaries](Mercenaries) or [enemies](Enemies).
+Castle Defenders' NPCs spawn from different kind of blocks. There are two sorts of blocks: the [craftable blocks](Craftable blocks) you can create to add [defenders](Defenders) to your home, and the [non-craftable blocks](Non-craftable blocks) that can only be found in the mod's buildings and generates [mercenaries](Mercenaries) or [enemies](Enemies).
 
 
 ### Buildings
